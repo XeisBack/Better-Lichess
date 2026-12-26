@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Better Lichess settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="settings-card">
+    <header>
+      <p class="kicker">BETTER LICHESS</p>
+      <h1>Appearance</h1>
+      <p>Choose how the dashboard looks on lichess.org. Your choice is saved automatically.</p>
+    </header>
+
+    <fieldset>
+      <legend>Dashboard theme</legend>
+      <label class="theme-option">
+        <input type="radio" name="theme" value="light">
+        <span class="theme-preview theme-preview--light" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>Light</strong><small>White cards, dark text, neon yellow highlights.</small></span>
+      </label>
+      <label class="theme-option">
+        <input type="radio" name="theme" value="dark">
+        <span class="theme-preview theme-preview--dark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>Dark</strong><small>Dark grey cards, white text, purple highlights.</small></span>
+      </label>
+    </fieldset>
+
+    <p id="status" role="status">Loading settings…</p>
+  </main>
+  <script src="theme-default.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -238,6 +238,7 @@
   else if (info.type === 'injected') document.documentElement.classList.add('ref-injected');
 
   const start = async () => {
+    await LR.themeReady;
     try {
       if (info.type === 'custom') {
         if (info.page === 'home') {

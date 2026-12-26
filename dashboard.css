@@ -1291,3 +1291,140 @@ html.ref-wrapped body > *:not(#lichess-reference-root) { display: none !importan
 
 /* Keep switches as pills inside the vertical preference toggle cells. */
 .ref-pref-toggle-cell .ref-switch { flex: 0 0 21px; }
+
+/* --------------------------------------------------------------------------
+   Dark mode — dark grey surfaces, white text, purple highlights
+   -------------------------------------------------------------------------- */
+html.ref-theme-dark,
+html.ref-theme-dark #lichess-reference-root {
+  --ref-ink: #f2f4f3;
+  --ref-ink-2: #e4e8e6;
+  --ref-muted: #aab3af;
+  --ref-faint: #7f8985;
+  --ref-line: rgba(255, 255, 255, .14);
+  --ref-line-soft: rgba(255, 255, 255, .08);
+  --ref-yellow: #b98cff;
+  --ref-yellow-2: #a97cff;
+  --ref-dark: #17191a;
+  --ref-dark-2: #202324;
+  --ref-dark-3: #2a2d2e;
+  --ref-shell: #242728;
+  --ref-card: #2c3031;
+  --ref-card-2: #33383a;
+  --ref-lav: #4a4560;
+  --ref-lav-2: #554e70;
+  --ref-slate: #9aa3a0;
+  --ref-white: #f5f7f6;
+}
+html.ref-theme-dark,
+html.ref-theme-dark body { background: #151718 !important; color: #f2f4f3 !important; }
+html.ref-theme-dark #lichess-reference-root { background: #151718; }
+html.ref-theme-dark .ref-backdrop {
+  background: radial-gradient(ellipse at 50% 42%, rgba(70, 62, 92, .28), transparent 62%), #151718;
+}
+html.ref-theme-dark .ref-shell { background: var(--ref-shell); border-color: rgba(255,255,255,.12); box-shadow: 0 22px 60px rgba(0,0,0,.35); }
+html.ref-theme-dark .ref-card,
+html.ref-theme-dark .ref-lobby-card,
+html.ref-theme-dark .ref-prefs-panel,
+html.ref-theme-dark .ref-conversation-card,
+html.ref-theme-dark .ref-inbox-card,
+html.ref-theme-dark .ref-native-surface,
+html.ref-theme-dark .ref-modal { background: var(--ref-card); border-color: var(--ref-line); color: var(--ref-ink); }
+html.ref-theme-dark .ref-card--lav { background: linear-gradient(155deg, #3b3748 0%, #302d3d 100%); }
+html.ref-theme-dark .ref-stats-card {
+  background: linear-gradient(178deg, #3a3d46 0%, #34413f 45%, #2f3b37 100%);
+  border-color: rgba(255,255,255,.14);
+}
+html.ref-theme-dark .ref-hero--light {
+  background: radial-gradient(ellipse at 74% 30%, rgba(185,140,255,.12), transparent 58%), linear-gradient(120deg, #2b2e33, #34313f);
+  border-color: rgba(255,255,255,.12);
+}
+html.ref-theme-dark .ref-hero--light .ref-hero-copy h1,
+html.ref-theme-dark .ref-hero--light .ref-hero-copy p,
+html.ref-theme-dark .ref-hero--light .ref-profile-meta { color: #f2f4f3; }
+html.ref-theme-dark .ref-hero--light .ref-hero-search-static { color: #d7dcd9; }
+html.ref-theme-dark .ref-hero--light .ref-hero-search-static strong { color: #fff; }
+html.ref-theme-dark .ref-rail-logo,
+html.ref-theme-dark .ref-rail-pill,
+html.ref-theme-dark .ref-rail-bottom { background: var(--ref-card); box-shadow: none; }
+html.ref-theme-dark .ref-rail-link.active { background: var(--ref-lav); color: var(--ref-ink); }
+html.ref-theme-dark .ref-btn { background: var(--ref-card-2); color: var(--ref-ink); border: 1px solid var(--ref-line); }
+html.ref-theme-dark .ref-btn--dark { background: var(--ref-yellow); color: #fff; }
+html.ref-theme-dark .ref-circle-btn { background: var(--ref-card); color: var(--ref-ink); border-color: var(--ref-line); }
+html.ref-theme-dark .ref-circle-btn--dark { background: var(--ref-dark-2); color: var(--ref-ink); }
+html.ref-theme-dark .ref-filter-select,
+html.ref-theme-dark .ref-field,
+html.ref-theme-dark .ref-reply-form,
+html.ref-theme-dark .ref-hero-search-pill { background: var(--ref-card-2); border-color: var(--ref-line); color: var(--ref-ink); }
+html.ref-theme-dark .ref-field:focus-within,
+html.ref-theme-dark .ref-reply-form:focus-within { background: var(--ref-card); }
+html.ref-theme-dark .ref-table-row,
+html.ref-theme-dark .ref-lobby-row,
+html.ref-theme-dark .ref-pref-row,
+html.ref-theme-dark .ref-notification-row,
+html.ref-theme-dark .ref-message-contact { border-color: var(--ref-line-soft); }
+html.ref-theme-dark .ref-message-contact.active,
+html.ref-theme-dark a.ref-lobby-row:hover,
+html.ref-theme-dark a.ref-table-row:hover { background: rgba(255,255,255,.07); }
+html.ref-theme-dark .ref-message-bubble { background: var(--ref-card-2); color: var(--ref-ink); }
+html.ref-theme-dark .ref-message-bubble.own { background: var(--ref-yellow); color: #fff; }
+html.ref-theme-dark .ref-prefs-nav a { color: var(--ref-ink); }
+html.ref-theme-dark .ref-prefs-nav a.active { background: var(--ref-lav); color: var(--ref-ink); }
+html.ref-theme-dark .ref-switch { background: #4a5052; }
+html.ref-theme-dark .ref-switch.on { background: var(--ref-yellow); }
+html.ref-theme-dark .ref-switch.on::after { background: #fff; }
+html.ref-theme-dark .ref-pref-always { background: rgba(255,255,255,.1); color: #e6e9e7; }
+html.ref-theme-dark .ref-seg { background: var(--ref-card-2); border-color: var(--ref-line); }
+html.ref-theme-dark .ref-seg-btn { color: var(--ref-ink); }
+html.ref-theme-dark .ref-seg-btn.active { background: var(--ref-yellow); color: #fff; }
+html.ref-theme-dark .ref-rating-point-tag { background: #34383a; border-color: var(--ref-line); color: var(--ref-ink); }
+html.ref-theme-dark .ref-hero-tabs a.active,
+html.ref-theme-dark .ref-message a,
+html.ref-theme-dark .ref-reply-form button,
+html.ref-theme-dark .ref-play-tile--accent .ref-play-tile-label { color: #fff; }
+html.ref-theme-dark .ref-hero-search-icon,
+html.ref-theme-dark .ref-hero--light .ref-hero-tabs a.active { color: #fff; }
+html.ref-theme-dark .ref-rating-chart stop,
+html.ref-theme-dark .ref-rating-chart-lg stop { stop-color: #b98cff; }
+html.ref-theme-dark .ref-rating-chart path[stroke="#4d551d"],
+html.ref-theme-dark .ref-rating-chart-lg path[stroke="#4d551d"] { stroke: #d7c8ff; }
+html.ref-theme-dark .ref-rating-chart circle[stroke="#dcf710"],
+html.ref-theme-dark .ref-rating-chart-lg circle[stroke="#dcf710"] { stroke: #b98cff; }
+html.ref-theme-dark .ref-donut circle[stroke="#dcf710"],
+html.ref-theme-dark .ref-gauge path[stroke="#dcf710"] { stroke: #b98cff; }
+html.ref-theme-dark .ref-donut circle[stroke="#dde4e0"],
+html.ref-theme-dark .ref-gauge path[stroke="#e1e8e4"] { stroke: #3a4042; }
+html.ref-theme-dark .ref-lessons-bar i { background: #b98cff; }
+
+/* Native Lichess pages inside wrapped/injected modes also inherit the dark palette. */
+html.ref-theme-dark #main-wrap,
+html.ref-theme-dark .ref-native-surface { background: #1d2021 !important; color: var(--ref-ink) !important; }
+html.ref-theme-dark .box,
+html.ref-theme-dark .box-pad,
+html.ref-theme-dark .page-menu,
+html.ref-theme-dark .user-show,
+html.ref-theme-dark .lobby__app,
+html.ref-theme-dark .lobby__table,
+html.ref-theme-dark .analyse__side,
+html.ref-theme-dark .puzzle__side,
+html.ref-theme-dark .learn__side { background: var(--ref-card) !important; color: var(--ref-ink) !important; border-color: var(--ref-line) !important; }
+html.ref-theme-dark .button,
+html.ref-theme-dark .button-green,
+html.ref-theme-dark .button-metal { background: var(--ref-card-2) !important; color: var(--ref-ink) !important; border-color: var(--ref-line) !important; }
+html.ref-theme-dark .ref-native-surface .games__list .game { background: var(--ref-card-2) !important; }
+
+/* Dark-mode readability refinements. */
+html.ref-theme-dark .ref-stats-summary span { color: rgba(255,255,255,.78); }
+html.ref-theme-dark .ref-stats-footnote { color: rgba(255,255,255,.55); }
+html.ref-theme-dark .ref-chart-ranges button { color: rgba(255,255,255,.55); }
+html.ref-theme-dark .ref-chart-ranges button.active { color: #fff; background: rgba(255,255,255,.16); }
+html.ref-theme-dark .ref-hero-tabs a,
+html.ref-theme-dark .ref-hero--light .ref-hero-tabs a { color: var(--ref-ink); }
+html.ref-theme-dark .ref-hero-tabs a:hover,
+html.ref-theme-dark .ref-hero--light .ref-hero-tabs a:hover { color: #fff; background: rgba(255,255,255,.08); }
+html.ref-theme-dark .ref-legend { background: var(--ref-card-2); }
+html.ref-theme-dark .ref-legend span { color: var(--ref-ink); }
+html.ref-theme-dark .ref-gauge-center span { color: var(--ref-muted); }
+html.ref-theme-dark .ref-lessons-bar > i { background: #4a5052; }
+html.ref-theme-dark .ref-lessons-bar:first-child > i { background: #b98cff; }
+html.ref-theme-dark .ref-lessons-bar span { color: var(--ref-muted); }

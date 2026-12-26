@@ -1,14 +1,29 @@
 {
   "manifest_version": 2,
   "name": "Lichess Reference Dashboard",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "An exact reference-style dashboard for lichess.org, powered by live Lichess account data.",
-  "permissions": ["storage"],
+  "permissions": [
+    "storage"
+  ],
   "content_scripts": [
     {
-      "matches": ["https://lichess.org/*", "https://www.lichess.org/*"],
-      "js": ["core.js", "home.js", "profile.js", "pages.js", "main.js"],
-      "css": ["assets.css", "dashboard.css"],
+      "matches": [
+        "https://lichess.org/*",
+        "https://www.lichess.org/*"
+      ],
+      "js": [
+        "theme-default.js",
+        "core.js",
+        "home.js",
+        "profile.js",
+        "pages.js",
+        "main.js"
+      ],
+      "css": [
+        "assets.css",
+        "dashboard.css"
+      ],
       "run_at": "document_start"
     }
   ],
@@ -17,5 +32,9 @@
       "id": "{b7f4c2a1-6d3e-4f5a-9c8b-2e6d1a4f7c90}",
       "strict_min_version": "120.0"
     }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "browser_style": true
   }
 }
