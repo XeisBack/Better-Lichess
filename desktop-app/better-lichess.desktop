@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Better Lichess
+Comment=Better Lichess desktop dashboard
+Exec=/home/xe/better-lichess-app/run.sh
+Icon=/home/xe/better-lichess-app/better-lichess.svg
+Terminal=false
+Type=Application
+Categories=Game;
