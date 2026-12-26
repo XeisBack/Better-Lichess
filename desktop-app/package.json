@@ -1,0 +1,15 @@
+{
+  "name": "better-lichess-app",
+  "version": "1.0.0",
+  "description": "Better Lichess as a standalone desktop app using real Lichess API data.",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^39.0.0"
+  },
+  "allowScripts": {
+    "electron@39.8.10": true
+  }
+}

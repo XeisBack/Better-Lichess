@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Better Lichess</title>
+  <link rel="stylesheet" href="assets.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <main id="app-login" class="app-login">
+    <section class="app-login-card">
+      <p class="app-kicker">BETTER LICHESS</p>
+      <h1>Your Lichess dashboard</h1>
+      <p>Sign in with your Lichess username to load your real games, ratings, and stats. No Firefox required.</p>
+      <form id="login-form">
+        <label>Lichess username<input id="username" name="username" autocomplete="username" placeholder="gentoolarper" required></label>
+        <label>Lichess API token <span>(optional)</span><input id="token" name="token" type="password" autocomplete="off" placeholder="For private account data"></label>
+        <button type="submit">Open dashboard</button>
+        <p id="login-status" role="status"></p>
+      </form>
+      <p class="app-note">The token is stored only in this app. Public Lichess data works without one.</p>
+    </section>
+  </main>
+  <script>window.LR_APP_MODE = true;</script>
+  <script src="theme-default.js"></script>
+  <script src="core.js"></script>
+  <script src="home.js"></script>
+  <script src="router.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

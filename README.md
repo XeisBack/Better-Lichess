@@ -69,6 +69,19 @@ For the dark variant, set `window.LR_DEFAULT_THEME = 'dark';` in `theme-default.
 
 The extension runs only on `lichess.org` and `www.lichess.org`. It reads the signed-in user's public account data and sends preference/message/setup requests back to Lichess using the existing browser session.
 
+
+## Desktop app
+
+A standalone Electron version is included in [`desktop-app/`](./desktop-app/) and as [`better-lichess-desktop.zip`](./better-lichess-desktop.zip). It uses real Lichess API data and does not require Firefox.
+
+```sh
+cd desktop-app
+npm install
+npm start
+```
+
+Enter your Lichess username to open the dashboard. A Lichess API token is optional.
+
 ## License
 
 GNU General Public License v3. See [LICENSE](./LICENSE).

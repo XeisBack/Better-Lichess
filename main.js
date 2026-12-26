@@ -231,6 +231,9 @@
     return { type: 'injected' };
   };
 
+  // Desktop app mode loads the shared UI helpers without starting the Firefox router.
+  if (window.LR_APP_MODE) return;
+
   const info = classify();
 
   if (info.type === 'custom') document.documentElement.classList.add('ref-custom');
