@@ -4,21 +4,15 @@ Better Lichess is a Firefox extension that redesigns the real [lichess.org](http
 
 It uses your real Lichess session and API data — no fake games, ratings, messages, lessons, avatars, or notifications.
 
-## Download
-
-Two ready-to-load versions are included:
-
-- **[Better Lichess — Light](./better-lichess-light.xpi)** — white cards, dark text, neon yellow highlights.
-- **[Better Lichess — Dark](./better-lichess-dark.xpi)** — dark grey cards, white text, purple highlights.
-
-Both are also attached to the latest GitHub release: https://github.com/XeisBack/Better-Lichess/releases/latest
-
 ## Install in Firefox
 
-1. Download the Light or Dark `.xpi` file from the main page (Click -> more file actions -> download).
+1. Download the Light or Dark `.xpi` file.
+   - **[Better Lichess — Light](./better-lichess-light.xpi)** — white cards, dark text, neon yellow highlights.
+   - **[Better Lichess — Dark](./better-lichess-dark.xpi)** — dark grey cards, white text, purple highlights.
+   Both are also attached to the latest GitHub release: https://github.com/XeisBack/Better-Lichess/releases/latest
 2. Open Firefox and go to `about:debugging#/runtime/this-firefox`.
-3. Click **Load Temporary Add-on…** and select the `.xpi` file.
-4. Open [lichess.org](https://lichess.org/) and sign in with your Lichess account.
+4. Click **Load Temporary Add-on…** and select the `.xpi` file.
+5. Open [lichess.org](https://lichess.org/) and sign in with your Lichess account.
 
 Firefox requires add-ons to be signed for permanent installation. These XPIs are unsigned, so load them as temporary add-ons (they remain active until Firefox restarts). To install permanently, either sign the add-on or disable signature requirements in `about:config` with `xpinstall.signatures.required = false`.
 
