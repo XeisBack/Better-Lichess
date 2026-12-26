@@ -15,7 +15,7 @@ Both are also attached to the latest GitHub release: https://github.com/XeisBack
 
 ## Install in Firefox
 
-1. Download the Light or Dark `.xpi` file.
+1. Download the Light or Dark `.xpi` file from the main page (Click -> more file actions -> download).
 2. Open Firefox and go to `about:debugging#/runtime/this-firefox`.
 3. Click **Load Temporary Add-on…** and select the `.xpi` file.
 4. Open [lichess.org](https://lichess.org/) and sign in with your Lichess account.
