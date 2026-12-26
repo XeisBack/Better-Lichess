@@ -10,6 +10,7 @@ It uses your real Lichess session and API data — no fake games, ratings, messa
    - **[Better Lichess — Light](./better-lichess-light.xpi)** — white cards, dark text, neon yellow highlights.
    - **[Better Lichess — Dark](./better-lichess-dark.xpi)** — dark grey cards, white text, purple highlights.
    Both are also attached to the latest GitHub release: https://github.com/XeisBack/Better-Lichess/releases/latest
+
 2. Open Firefox and go to `about:debugging#/runtime/this-firefox`.
 4. Click **Load Temporary Add-on…** and select the `.xpi` file.
 5. Open [lichess.org](https://lichess.org/) and sign in with your Lichess account.
