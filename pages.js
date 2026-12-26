@@ -778,6 +778,13 @@
       <div><h2>Notifications</h2><p>Real Lichess notification preferences · saved to your account</p></div>
       <button type="button" class="ref-circle-btn" data-action="prefs-reload" aria-label="Reload from lichess.org" title="Reload from lichess.org" ${p.loading || p.busy ? 'disabled' : ''}>${icon('repeat', 17)}</button>
     </div>`;
+    const appearance = `<div class="ref-appearance" aria-label="Dashboard appearance">
+      <div><strong>Appearance</strong><small>Dashboard theme</small></div>
+      <div class="ref-seg" role="group" aria-label="Dashboard theme">
+        <button type="button" class="ref-seg-btn ${LR.theme === 'light' ? 'active' : ''}" data-action="theme-set" data-theme="light" aria-pressed="${LR.theme === 'light'}">Light</button>
+        <button type="button" class="ref-seg-btn ${LR.theme === 'dark' ? 'active' : ''}" data-action="theme-set" data-theme="dark" aria-pressed="${LR.theme === 'dark'}">Dark</button>
+      </div>
+    </div>`;
     let body = '';
     if (p.loading && !p.loaded) {
       body = `<div class="ref-prefs-loading">${LR.loadingHtml('Reading your real notification settings…')}</div>`;
@@ -794,7 +801,20 @@
           <button type="button" class="ref-btn ref-btn--dark" data-action="prefs-save" data-prefs-save ${p.busy || !dirty ? 'disabled' : ''}>${p.busy ? 'Saving…' : 'Save changes'}</button>
         </div>`;
     }
-    return LR.shell(`${hero}<div class="ref-prefs-grid">${nav}<section class="ref-card ref-prefs-panel" aria-label="Notification preferences">${head}${body}</section></div>`, { active: 'settings' });
+    return LR.shell(`${hero}<div class="ref-prefs-grid">${nav}<section class="ref-card ref-prefs-panel" aria-label="Notification preferences">${head}${appearance}${body}</section></div>`, { active: 'settings' });
+  };
+
+  LR.actions['theme-set'] = async (event, el) => {
+    const theme = el.dataset.theme === 'dark' ? 'dark' : 'light';
+    LR.applyTheme(theme);
+    document.querySelectorAll(`#${LR.ROOT_ID} [data-action="theme-set"]`).forEach((button) => {
+      const active = button.dataset.theme === theme;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    try {
+      if (typeof browser !== 'undefined' && browser.storage?.local) await browser.storage.local.set({ lrTheme: theme });
+    } catch (_) { /* the current page still changes immediately */ }
   };
 
   LR.actions['pref-toggle'] = (event, el) => {

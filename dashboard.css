@@ -1428,3 +1428,18 @@ html.ref-theme-dark .ref-gauge-center span { color: var(--ref-muted); }
 html.ref-theme-dark .ref-lessons-bar > i { background: #4a5052; }
 html.ref-theme-dark .ref-lessons-bar:first-child > i { background: #b98cff; }
 html.ref-theme-dark .ref-lessons-bar span { color: var(--ref-muted); }
+
+/* Appearance setting inside the Lichess preferences page. */
+.ref-appearance {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 10px 0 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--ref-line);
+  border-radius: 16px;
+  background: var(--ref-card-2);
+}
+.ref-appearance strong { display: block; font-size: 12px; color: var(--ref-ink); }
+.ref-appearance small { display: block; margin-top: 2px; color: var(--ref-muted); font-size: 9.5px; }

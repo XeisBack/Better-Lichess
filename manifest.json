@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Lichess Reference Dashboard",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "An exact reference-style dashboard for lichess.org, powered by live Lichess account data.",
   "permissions": [
     "storage"
